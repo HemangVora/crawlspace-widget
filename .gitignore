@@ -1,0 +1,16 @@
+# scratch tools and scratch copies of the widgets
+.scratch/
+
+# written or copied into a widget's folder by the widget checker (check.mjs)
+start.js
+index.html
+preview.json
+review.json
+replies.json
+sheet-*.png
+kept/
+.new
+.rounds.json
+*.bak
+
+.DS_Store

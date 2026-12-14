@@ -1,0 +1,52 @@
+{
+  "level": 4,
+  "use": "personal",
+  "core": "First-person view down the corridor from the current cell; three controls: turn left, step forward, turn right; depth reached; torch left; best depth today; a New run control when the torch is out",
+  "asked": "good UI; a 3D dungeon seen in first person, drawn from flat shapes with shading by distance; original palette and wording",
+  "theme": "dungeon crawl",
+  "manner": "first-person corridor view from flat shapes, shaded by distance",
+  "build": "pet",
+  "ideas": [
+    {
+      "name": "Torchlit corridor",
+      "body": "the corridor edge to edge on top as nested teal frames, each step darker; under it depth, torch bar and 3 keys",
+      "move": "lane",
+      "holds": "frames show the cells ahead; marigold arch is the way down; bar is torch left; number is depth; dots are the explored map",
+      "own": false,
+      "ground": "#0C181D #16303A #FFC145 #E8F5F2 #3FD0BD, night the same deep teal ink",
+      "rows": "no rows: label over value, 3 in a line",
+      "fit": 5
+    },
+    {
+      "name": "Corridor and map",
+      "body": "the corridor edge to edge at the left, the explored map as a grid of squares at the right, keys under both",
+      "move": "dots",
+      "holds": "squares show walked and seen cells, the white one is you; frames show the cells ahead",
+      "own": false,
+      "ground": "#101A2E #1C2B4A #FF6B5E #EEF2FF #6C8CFF, night the same deep blue",
+      "rows": "one meta line under the map",
+      "fit": 3
+    },
+    {
+      "name": "Corridor over torch",
+      "body": "the corridor edge to edge on top, a thick torch level across the middle that sinks with each step, keys below",
+      "move": "level",
+      "holds": "level is torch left; frames show the cells ahead; number is depth",
+      "own": false,
+      "ground": "#1A1410 #2B211A #FF8A2A #FFF1E0 #C9A27A, night the same deep umber",
+      "rows": "depth and best beside the level",
+      "fit": 3
+    },
+    {
+      "name": "Corridor in a box",
+      "body": "label and depth as type, the corridor in one box of corner 16, quiet outlined keys",
+      "move": "plate",
+      "holds": "box shows the cells ahead; number is depth; one line for the torch",
+      "own": false,
+      "ground": "#F4F6F5 #E4E9E7 #0F6B62 #14201E, night #121817 #1D2624 #5AD2C3 #E6F1EE",
+      "rows": "one gray meta line",
+      "fit": 3,
+      "calm": true
+    }
+  ]
+}

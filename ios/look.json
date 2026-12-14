@@ -1,0 +1,56 @@
+{
+  "level": 4,
+  "use": "personal",
+  "core": "First-person view down the corridor from the current cell; three controls: turn left, step forward, turn right; depth reached; torch left; best depth today; a New run button when the torch is out",
+  "asked": "good UI; a 3D dungeon seen in first person, drawn from flat shapes shaded by distance; original palette and wording",
+  "theme": true,
+  "build": "pet",
+  "things": ["stone corridor", "torch", "stairs down", "compass", "surveyor's map", "archway"],
+  "ideas": [
+    {
+      "name": "Torchlit corridor",
+      "body": "full-bleed corridor of nested teal stone trapezoids, each step darker, on blue-black; the way down is a marigold arch",
+      "holds": "walls show the cells ahead; marigold bar is torch left; number is depth; dots are the explored map",
+      "detail": "no monsters, no bricks, no texture",
+      "own": false,
+      "ground": "#0A1216 #2E9C92 #FFC145 #EAF5F2, dark twin the same",
+      "type": "default",
+      "rows": "no rows: one line of depth, torch, best",
+      "fit": 5
+    },
+    {
+      "name": "Surveyor's sheet",
+      "body": "pale blueprint sheet with the explored map as the big grid of squares, a small corridor window in a corner, coral marker for you",
+      "holds": "grid shows explored cells and the stairs; window shows the view ahead; number is depth",
+      "detail": "no corridor shading, two tones only",
+      "own": false,
+      "ground": "#E6EEFF #1B2F6B #FF5A4F #FFFFFF, dark twin #0E1730",
+      "type": "default",
+      "rows": "stat pairs under the grid",
+      "fit": 2
+    },
+    {
+      "name": "Burning torch",
+      "body": "a tall tangerine flame column that sinks with each step on charcoal, corridor as a narrow slot beside it",
+      "holds": "column height is torch left; slot shows the cell ahead; number is depth",
+      "detail": "no map, corridor only two steps deep",
+      "own": true,
+      "ground": "#17130F #FF7A1A #FFD9A8 #2A231C, dark twin the same",
+      "type": "rounded",
+      "rows": "depth and best stacked at the right",
+      "fit": 3
+    },
+    {
+      "name": "Ink corridor",
+      "body": "white card, corridor drawn as ink outlines only, gray text, one green for the way down",
+      "holds": "lines show the cells ahead; green arch is the stairs; number is depth",
+      "detail": "no fills, no shading",
+      "own": false,
+      "ground": "#FFFFFF #15181C #1E8E4E #6B7280, dark twin #111315",
+      "type": "default",
+      "rows": "one gray meta line",
+      "fit": 3,
+      "calm": true
+    }
+  ]
+}

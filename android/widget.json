@@ -1,0 +1,17 @@
+{"harness": "2.0", "platform": "android", 
+  "name": "Crawlspace",
+  "prompt": "A first-person dungeon crawler that runs inside a Home screen widget, called Crawlspace. Turn-based on a grid with three controls: turn left, step forward, turn right. Each tap redraws the first-person view down the corridor, drawn from flat shapes shaded by distance, with a clearly marked way down when it is in sight. The maze comes from a seed built from the local date, so everyone gets the same dungeon on the same day. Reaching the way down takes you one floor deeper (a new maze from date and depth). A torch burns one unit per step; when it runs out the run ends. Depth reached is the score, and the best depth of the day is kept. An ended run shows a New run control. Larger sizes add a minimap of explored cells, the facing, depth, torch left and best today. At local midnight a new dungeon begins. No network. Good UI, original palette and wording.",
+  "look": {
+    "level": 4,
+    "style": "Torchlit corridor",
+    "manner": true,
+    "idea": "The corridor ahead, depth reached, torch left",
+    "hero": "the first-person corridor in teal stone, edge to edge, darker with each step",
+    "archetype": "board",
+    "palette": "deep teal ink ground #0E2027 (dark #0B181D), teal stone by distance, marigold #FFC145 for the torch, the step key and the way down, pale mint ink",
+    "type": "Default, label 15, the depth Bold 34, values 15 SemiBold, meta 13"
+  },
+  "hosts": [],
+  "connector": null,
+  "updates": [{ "kind": "clock", "origin": "asked", "words": "at local midnight a new dungeon begins", "every": 1440 }]
+}
